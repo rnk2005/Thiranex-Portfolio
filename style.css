@@ -1,0 +1,302 @@
+
+
+:root{
+    --primary:#2563eb;
+    --background:#f4f4f4;
+    --card:#ffffff;
+    --text:#333333;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height:1.6;
+}
+
+
+header{
+    background: var(--primary);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+    opacity:0.9;
+}
+
+
+
+.profile{
+    width: 170px;
+    height: 170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    display:block;
+    margin:0 auto 20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.3s ease;
+}
+
+.profile:hover{
+    transform:scale(1.00);
+    box-shadow:0 12px 25px rgba(0,0,0,0.5);
+}
+
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+nav a:hover{
+    background:white;
+    color:#2563eb;
+}
+
+
+
+main{
+    width:80%;
+    margin:30px auto;
+}
+
+/* Sections */
+
+section{
+    background: var(--card);
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+section{
+    transition:0.3s ease;
+}
+
+section:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+section h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+section p{
+    margin-bottom:15px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:#e8f0fe;
+    margin:10px 0;
+    padding:12px;
+    border-left:5px solid #2563eb;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+li:hover{
+    transform:translateX(10px);
+    background:#d6e4ff;
+}
+
+.project-card{
+    background:#f8f9fa;
+    padding:20px;
+    margin:20px 0;
+    border-left:6px solid #2563eb;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.project-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+
+form{
+    margin-top:15px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+    box-shadow:0 8px 16px rgba(0,0,0,0.2);
+}
+
+button:active{
+    transform:scale(0.98);
+}
+
+/* Responsive Design */
+
+
+@media (max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    main{
+        width:95%;
+    }
+
+    .profile{
+        width:140px;
+        height:140px;
+    }
+
+    section{
+        padding:18px;
+    }
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:#2563eb;
+    color:white;
+    padding:20px 30px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-5px);
+}
+
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:16px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#2563eb;
+    outline:none;
+    box-shadow:0 0 8px rgba(37,99,235,0.3);
+}
+
+
+.dark{
+    --background:#121212;
+    --card:#1e1e1e;
+    --text:#ffffff;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
